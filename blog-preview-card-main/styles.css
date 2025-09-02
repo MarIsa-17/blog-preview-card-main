@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background-color:  hsl(47, 88.30%, 63.10%);
+    font-family: "Figtree", sans-serif;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
+main{
+    background-color: white;
+    border: solid 2px black;
+    padding: 20px;
+    border-radius: 15px;
+    align-content: center;
+    box-shadow: 6px 6px;
+    margin: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 375px;
+}
+main img{
+    border-radius: 15px;
+    width: 100%;
+}
+.learning{
+    padding: 5px;
+    margin: 20px 0;
+    background-color:hsl(47, 88.30%, 63.10%);
+    border-radius: 5px;
+    width: 25%;
+    text-align: center;
+    font-weight: 500;
+}
+.fecha{
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+h1{
+    font-weight: 800;
+    font-size: 24px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+h1:hover{
+    color: hsl(47, 61%, 54%);
+}
+.parrafo{
+    font-weight: 200;
+    color: Gray;
+    
+}
+.firma{
+    display: flex;
+    align-items: center;
+}
+.firma img{
+    margin: 20px;
+    width: 50px;
+}
+.firma p{
+    font-weight: 700;
+    font-size: 16px;
+}
